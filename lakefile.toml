@@ -1,0 +1,22 @@
+name = "LeanBench"
+version = "0.1.0"
+defaultTargets = ["LeanBench"]
+
+[[lean_lib]]
+name = "LeanBench"
+
+[[lean_lib]]
+name = "LeanBench.Examples"
+roots = ["LeanBench.Examples"]
+
+[[lean_exe]]
+name = "leanbench"
+root = "Main"
+
+[[lean_exe]]
+name = "test-stats"
+root = "Test.Stats"
+
+[[lean_exe]]
+name = "test-timer"
+root = "Test.Timer"
